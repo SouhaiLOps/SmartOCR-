@@ -1,0 +1,12 @@
+
+---
+
+## 6) `.gitignore`
+
+```gitignore
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+*.log
